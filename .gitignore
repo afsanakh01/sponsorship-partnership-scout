@@ -1,0 +1,6 @@
+.env
+approval_queue.csv
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+*.pyc
