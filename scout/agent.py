@@ -9,7 +9,7 @@ from typing import Protocol
 
 from .tools import ToolBox
 
-DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 MAX_STEPS = 8
 
 SYSTEM_PROMPT = """You are an UNOFFICIAL research assistant prototype helping the founder of a youth sports organisation find sponsor, partner and funding opportunities in New Zealand. According to its public job advert, the organisation has connected 455,000+ people through sport and aims to connect one million people by 2035.
