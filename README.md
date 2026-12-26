@@ -1,0 +1,1 @@
+# sponsorship-partnership-scout
